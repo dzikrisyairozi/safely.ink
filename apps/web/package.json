@@ -16,34 +16,34 @@
   },
   "dependencies": {
     "@mdx-js/loader": "3.1.1",
-    "@next/mdx": "16.4.0",
-    "@react-three/fiber": "^9.8.1",
-    "@remotion/player": "4.0.535",
+    "@next/mdx": "16.4.6",
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/player": "4.0.547",
     "@repo/i18n": "workspace:*",
     "@repo/tailwind-config": "workspace:*",
     "@repo/ui": "workspace:*",
-    "framer-motion": "^14.1.0",
-    "lucide-react": "^1.54.0",
-    "next": "16.4.0",
+    "framer-motion": "^14.14.0",
+    "lucide-react": "^1.83.0",
+    "next": "16.4.6",
     "next-themes": "^0.4.6",
-    "react": "19.3.0",
-    "react-dom": "19.3.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
     "remark-gfm": "^4.0.1",
-    "remotion": "4.0.535",
-    "three": "^0.186.1"
+    "remotion": "4.0.547",
+    "three": "^0.187.0"
   },
   "devDependencies": {
-    "@remotion/cli": "4.0.535",
+    "@remotion/cli": "4.0.547",
     "@tailwindcss/postcss": "^4",
     "@types/mdx": "^2.0.14",
     "@types/node": "^26",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "@types/three": "^0.186.0",
+    "@types/three": "^0.187.0",
     "eslint": "^9.39.5",
-    "eslint-config-next": "16.4.0",
+    "eslint-config-next": "16.4.6",
     "tailwindcss": "^4",
     "typescript": "^6.0.3",
-    "vitest": "^5.0.3"
+    "vitest": "^5.1.2"
   }
 }
